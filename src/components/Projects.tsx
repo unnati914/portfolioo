@@ -5,8 +5,7 @@ import {
   CardDescription,
   CardHeader,
   CardTitle,
-} from "@/components/ui/card";
-import { ExternalLink, Github } from "lucide-react";
+} from "./ui/card";
 
 interface ProjectProps {
   title: string;
@@ -23,44 +22,59 @@ const projects: ProjectProps[] = [
     title: "OneMantra Dashboard",
     company: "AssetMantle",
     duration: "February 2024 – Present",
-    description: "Led development of the OneMantra dashboard using Next.js, which boosted frontend performance and responsiveness.",
-    technologies: ["Next.js", "React", "REST APIs", "Blockchain", "Performance Optimization"],
+    description:
+      "Led development of the OneMantra dashboard using Next.js, which boosted frontend performance and responsiveness.",
+    technologies: [
+      "Next.js",
+      "React",
+      "REST APIs",
+      "Blockchain",
+      "Performance Optimization",
+    ],
     achievements: [
       "Led development of the OneMantra dashboard using Next.js",
       "Built reusable React components and integrated REST APIs for dynamic blockchain data rendering",
       "Achieved a 35% reduction in page load time by optimizing API calls and implementing lazy loading strategies",
-      "Implemented secure wallet integrations and streamlined complex blockchain-based UI flows"
+      "Implemented secure wallet integrations and streamlined complex blockchain-based UI flows",
     ],
-    location: "Remote"
+    location: "Remote",
   },
   {
     title: "Airline Financial Systems Dashboard",
     company: "Accelya Services India Pvt. Ltd",
     duration: "January 2023 – January 2024",
-    description: "Engineered internal dashboards for airline financial systems using React and Node.js.",
-    technologies: ["React", "Node.js", "REST APIs", "Authentication", "Agile Development"],
+    description:
+      "Engineered internal dashboards for airline financial systems using React and Node.js.",
+    technologies: [
+      "React",
+      "Node.js",
+      "REST APIs",
+      "Authentication",
+      "Agile Development",
+    ],
     achievements: [
       "Engineered internal dashboards for airline financial systems using React and Node.js",
       "Migrated monolithic frontends to modular, maintainable React components with seamless API integration",
       "Enhanced security with role-based access control and token-based authentication systems",
-      "Collaborated with cross-functional teams in Agile sprints to deliver production-grade features"
+      "Collaborated with cross-functional teams in Agile sprints to deliver production-grade features",
     ],
-    location: "Pune, India"
+    location: "Pune, India",
   },
   {
     title: "Big Data Analytics Platform",
     company: "Hitachi Vantara",
     duration: "June 2022 – December 2022",
-    description: "Internship focused on digital insights and big data analytics solutions.",
+    description:
+      "Internship focused on digital insights and big data analytics solutions.",
     technologies: ["Big Data", "Analytics", "Data Processing", "Insights"],
     achievements: [
       "Gained hands-on experience with big data analytics platforms",
       "Worked on digital insights and data processing solutions",
       "Collaborated with experienced data scientists and engineers",
-      "Contributed to various analytics projects and data visualization initiatives"
+      "Contributed to various analytics projects and data visualization initiatives",
     ],
-    location: "Pune, India"
-  }
+    location: "Pune, India",
+  },
 ];
 
 export const Projects = () => {
@@ -74,8 +88,9 @@ export const Projects = () => {
       </h2>
 
       <p className="text-xl text-muted-foreground text-center max-w-3xl mx-auto">
-        Here are some of the key projects I've worked on, showcasing my expertise in web development, 
-        blockchain technologies, and performance optimization.
+        Here are some of the key projects I've worked on, showcasing my
+        expertise in web development, blockchain technologies, and performance
+        optimization.
       </p>
 
       <div className="grid gap-8">
@@ -95,12 +110,12 @@ export const Projects = () => {
                 </div>
               </div>
             </CardHeader>
-            
+
             <CardContent className="pt-6">
               <p className="text-lg text-muted-foreground mb-6">
                 {project.description}
               </p>
-              
+
               <div className="space-y-4">
                 <h4 className="font-semibold text-lg">Key Achievements:</h4>
                 <ul className="space-y-2">

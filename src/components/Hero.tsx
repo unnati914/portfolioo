@@ -21,27 +21,20 @@ export const Hero = () => {
         </main>
 
         <p className="text-xl text-muted-foreground md:w-10/12 mx-auto lg:mx-0">
-          Passionate Software Developer with expertise in React, Next.js, and blockchain technologies. 
-          Currently working at AssetMantle, building innovative web solutions and optimizing performance.
+          Passionate Software Developer with expertise in React, Next.js, and
+          blockchain technologies. Currently working at AssetMantle, building
+          innovative web solutions and optimizing performance.
         </p>
 
         <div className="space-y-4 md:space-y-0 md:space-x-4">
           <Button className="w-full md:w-1/3">
-            <a
-              href="#contact"
-              target="_self"
-              rel="noopener noreferrer"
-            >
+            <a href="#contact" target="_self" rel="noopener noreferrer">
               Get In Touch
             </a>
           </Button>
 
           <Button variant="outline" className="w-full md:w-1/3">
-            <a
-              href="#projects"
-              target="_self"
-              rel="noopener noreferrer"
-            >
+            <a href="#projects" target="_self" rel="noopener noreferrer">
               View Projects
             </a>
           </Button>

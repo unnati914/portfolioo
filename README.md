@@ -29,17 +29,20 @@ A modern, responsive portfolio website built with React, TypeScript, and Tailwin
 ### Installation
 
 1. Clone the repository:
+
    ```bash
    git clone <your-repo-url>
    cd yash-mane-portfolio
    ```
 
 2. Install dependencies:
+
    ```bash
    npm install
    ```
 
 3. Start the development server:
+
    ```bash
    npm run dev
    ```
@@ -56,18 +59,22 @@ A modern, responsive portfolio website built with React, TypeScript, and Tailwin
 ## Customization
 
 ### Personal Information
+
 Update the following components with your information:
+
 - `src/components/Hero.tsx` - Your name, title, and description
 - `src/components/About.tsx` - Your background and story
 - `src/components/Contact.tsx` - Your contact details
 - `src/components/Footer.tsx` - Social media links and contact info
 
 ### Styling
+
 - Modify `src/index.css` for global styles
 - Update `tailwind.config.cjs` for custom theme colors
 - Edit individual component files for specific styling changes
 
 ### Content
+
 - Replace placeholder images in `src/assets/`
 - Update project descriptions and skills in `src/components/Features.tsx`
 - Modify services offered in `src/components/Pricing.tsx`
@@ -75,16 +82,19 @@ Update the following components with your information:
 ## Deployment
 
 ### Build for Production
+
 ```bash
 npm run build
 ```
 
 ### Deploy to Vercel (Recommended)
+
 1. Install Vercel CLI: `npm i -g vercel`
 2. Run: `vercel`
 3. Follow the prompts to deploy
 
 ### Deploy to Netlify
+
 1. Build the project: `npm run build`
 2. Upload the `dist` folder to Netlify
 3. Configure your domain and settings

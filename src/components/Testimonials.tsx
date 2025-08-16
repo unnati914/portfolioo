@@ -16,23 +16,27 @@ interface TestimonialProps {
 const testimonials: TestimonialProps[] = [
   {
     name: "Performance Optimization",
-    comment: "Achieved 35% reduction in page load time through strategic API optimization and lazy loading implementation.",
-    role: "AssetMantle Project"
+    comment:
+      "Achieved 35% reduction in page load time through strategic API optimization and lazy loading implementation.",
+    role: "AssetMantle Project",
   },
   {
     name: "Blockchain Development",
-    comment: "Led development of OneMantra dashboard with secure wallet integrations and complex blockchain UI flows.",
-    role: "Next.js & React"
+    comment:
+      "Led development of OneMantra dashboard with secure wallet integrations and complex blockchain UI flows.",
+    role: "Next.js & React",
   },
   {
     name: "System Migration",
-    comment: "Successfully migrated monolithic frontends to modular React components with seamless API integration.",
-    role: "Accelya Services"
+    comment:
+      "Successfully migrated monolithic frontends to modular React components with seamless API integration.",
+    role: "Accelya Services",
   },
   {
     name: "Security Implementation",
-    comment: "Enhanced security with role-based access control and token-based authentication systems.",
-    role: "Enterprise Solutions"
+    comment:
+      "Enhanced security with role-based access control and token-based authentication systems.",
+    role: "Enterprise Solutions",
   },
 ];
 
@@ -47,7 +51,8 @@ export const Testimonials = () => {
       </h2>
 
       <p className="text-xl text-muted-foreground pt-4 pb-8">
-        Notable accomplishments and technical achievements from my professional experience.
+        Notable accomplishments and technical achievements from my professional
+        experience.
       </p>
 
       <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

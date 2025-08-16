@@ -9,8 +9,8 @@ export const Footer = () => {
             Yash Mane
           </a>
           <p>
-            Software Developer passionate about creating innovative web solutions 
-            and delivering exceptional user experiences
+            Software Developer passionate about creating innovative web
+            solutions and delivering exceptional user experiences
           </p>
         </div>
 
@@ -113,10 +113,7 @@ export const Footer = () => {
           </div>
 
           <div>
-            <a
-              href="#contact"
-              className="opacity-60 hover:opacity-100"
-            >
+            <a href="#contact" className="opacity-60 hover:opacity-100">
               Contact Form
             </a>
           </div>

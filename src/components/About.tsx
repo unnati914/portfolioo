@@ -22,28 +22,33 @@ export const About = () => {
                 <strong>
                   Hi! I'm Yash Mane, a Software Developer based in Pune, India.
                 </strong>
-                <br />
-                I graduated with a Bachelor of Technology in Computer Engineering from Savitribai Phule Pune University 
-                and have been passionate about building innovative web solutions ever since.
+                <br />I graduated with a Bachelor of Technology in Computer
+                Engineering from Savitribai Phule Pune University and have been
+                passionate about building innovative web solutions ever since.
               </p>
 
               <p className="text-xl text-muted-foreground mt-4">
                 <strong>✨ Current Role</strong>
                 <br />
-                I'm currently working as a Software Developer at AssetMantle, where I lead the development of 
-                the OneMantra dashboard using Next.js and React, achieving significant performance improvements.
+                I'm currently working as a Software Developer at AssetMantle,
+                where I lead the development of the OneMantra dashboard using
+                Next.js and React, achieving significant performance
+                improvements.
               </p>
 
               <p className="text-xl text-muted-foreground mt-4">
                 <strong>🤝 Experience</strong>
                 <br />
-                Previously, I worked at Accelya Services India Pvt. Ltd, where I engineered internal dashboards 
-                for airline financial systems and migrated monolithic frontends to modular React components.
+                Previously, I worked at Accelya Services India Pvt. Ltd, where I
+                engineered internal dashboards for airline financial systems and
+                migrated monolithic frontends to modular React components.
               </p>
 
               <p className="text-xl text-muted-foreground mt-4">
-                I specialize in React, Next.js, Node.js, and blockchain technologies. My passion lies in 
-                creating efficient, scalable solutions and optimizing performance to deliver exceptional user experiences.
+                I specialize in React, Next.js, Node.js, and blockchain
+                technologies. My passion lies in creating efficient, scalable
+                solutions and optimizing performance to deliver exceptional user
+                experiences.
               </p>
             </div>
             {/* <Statistics /> */}

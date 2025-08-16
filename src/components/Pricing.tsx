@@ -97,7 +97,8 @@ export const Pricing = () => {
         & Solutions
       </h2>
       <h3 className="text-xl text-center text-muted-foreground pt-4 pb-8">
-        From simple landing pages to complex web applications, I deliver solutions that drive results.
+        From simple landing pages to complex web applications, I deliver
+        solutions that drive results.
       </h3>
 
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

@@ -32,7 +32,8 @@ const FAQList: FAQProps[] = [
     value: "item-3",
   },
   {
-    question: "Can you work with existing codebases or only start from scratch?",
+    question:
+      "Can you work with existing codebases or only start from scratch?",
     answer:
       "I can work with both! Whether you need a complete overhaul of an existing application, want to add new features, or prefer starting fresh, I'm comfortable with all scenarios.",
     value: "item-4",

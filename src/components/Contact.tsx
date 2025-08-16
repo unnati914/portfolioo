@@ -13,7 +13,8 @@ export const Contact = () => {
           </span>
         </h2>
         <p className="text-xl text-muted-foreground mt-4">
-          Ready to bring your ideas to life? Get in touch and let's discuss your project.
+          Ready to bring your ideas to life? Get in touch and let's discuss your
+          project.
         </p>
       </div>
 
@@ -38,7 +39,9 @@ export const Contact = () => {
               </div>
               <div>
                 <h4 className="font-semibold mb-2">Available For</h4>
-                <p className="text-muted-foreground">Full-time Positions, Freelance Projects, Consulting</p>
+                <p className="text-muted-foreground">
+                  Full-time Positions, Freelance Projects, Consulting
+                </p>
               </div>
             </CardContent>
           </Card>
@@ -48,24 +51,24 @@ export const Contact = () => {
               <CardTitle>Quick Links</CardTitle>
             </CardHeader>
             <CardContent className="space-y-2">
-              <a 
-                href="https://github.com/yashsmane" 
-                target="_blank" 
+              <a
+                href="https://github.com/yashsmane"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="block text-primary hover:underline"
               >
                 GitHub Profile
               </a>
-              <a 
-                href="https://linkedin.com/in/yash-mane-2736bblaa" 
-                target="_blank" 
+              <a
+                href="https://linkedin.com/in/yash-mane-2736bblaa"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="block text-primary hover:underline"
               >
                 LinkedIn Profile
               </a>
-              <a 
-                href="#projects" 
+              <a
+                href="#projects"
                 className="block text-primary hover:underline"
               >
                 View My Work
@@ -89,16 +92,26 @@ export const Contact = () => {
               <label htmlFor="email" className="block text-sm font-medium mb-2">
                 Email
               </label>
-              <Input id="email" type="email" placeholder="your.email@example.com" />
+              <Input
+                id="email"
+                type="email"
+                placeholder="your.email@example.com"
+              />
             </div>
             <div>
-              <label htmlFor="subject" className="block text-sm font-medium mb-2">
+              <label
+                htmlFor="subject"
+                className="block text-sm font-medium mb-2"
+              >
                 Subject
               </label>
               <Input id="subject" placeholder="Project inquiry" />
             </div>
             <div>
-              <label htmlFor="message" className="block text-sm font-medium mb-2">
+              <label
+                htmlFor="message"
+                className="block text-sm font-medium mb-2"
+              >
                 Message
               </label>
               <textarea
@@ -108,9 +121,7 @@ export const Contact = () => {
                 placeholder="Tell me about your project..."
               />
             </div>
-            <Button className="w-full">
-              Send Message
-            </Button>
+            <Button className="w-full">Send Message</Button>
           </CardContent>
         </Card>
       </div>
